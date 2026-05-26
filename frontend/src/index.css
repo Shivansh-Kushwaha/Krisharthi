@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Kerala Agricultural Theme */
+    --background: 120 20% 98%;
+    --foreground: 140 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 140 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 15% 15%;
+
+    /* Kerala Green Primary */
+    --primary: 140 60% 35%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 140 65% 30%;
+
+    /* Earth Secondary */
+    --secondary: 30 25% 88%;
+    --secondary-foreground: 140 15% 25%;
+
+    --muted: 120 15% 94%;
+    --muted-foreground: 140 10% 45%;
+
+    /* Warm Accent */
+    --accent: 45 85% 70%;
+    --accent-foreground: 140 15% 25%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 120 15% 88%;
+    --input: 120 15% 92%;
+    --ring: 140 60% 35%;
+
+    /* Agricultural Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(140 60% 35%), hsl(120 55% 40%));
+    --gradient-warm: linear-gradient(135deg, hsl(45 85% 70%), hsl(35 80% 65%));
+    --gradient-earth: linear-gradient(180deg, hsl(30 25% 95%), hsl(120 20% 98%));
+    --gradient-hero: linear-gradient(115deg, hsl(142 64% 12% / 0.92), hsl(142 55% 20% / 0.58), hsl(42 90% 56% / 0.24));
+    --gradient-cta: linear-gradient(135deg, hsl(142 64% 18%), hsl(125 48% 31%));
+    --landing-forest: 142 64% 18%;
+    --landing-leaf: 132 48% 42%;
+    --landing-mist: 120 28% 96%;
+    --landing-sun: 40 92% 56%;
+    --gradient-hero: linear-gradient(115deg, hsl(142 64% 12% / 0.92), hsl(142 55% 20% / 0.58), hsl(42 90% 56% / 0.24));
+    --gradient-cta: linear-gradient(135deg, hsl(142 64% 18%), hsl(125 48% 31%));
+    --landing-forest: 142 64% 18%;
+    --landing-leaf: 132 48% 42%;
+    --landing-mist: 120 28% 96%;
+    --landing-sun: 40 92% 56%;
+    /* Shadows */
+    --shadow-soft: 0 4px 12px hsl(140 60% 35% / 0.1);
+    --shadow-warm: 0 8px 25px hsl(45 85% 70% / 0.15);
+    --shadow-card-hover: 0 24px 55px hsl(142 64% 18% / 0.16);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 150 10% 10%;
+    --foreground: 120 10% 92%;
+
+    --card: 150 10% 13%;
+    --card-foreground: 120 10% 92%;
+
+    --popover: 150 10% 13%;
+    --popover-foreground: 120 10% 92%;
+
+    --primary: 140 55% 45%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 140 60% 40%;
+
+    --secondary: 150 10% 18%;
+    --secondary-foreground: 120 10% 88%;
+
+    --muted: 150 10% 18%;
+    --muted-foreground: 120 8% 60%;
+
+    --accent: 45 60% 45%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 65% 45%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 150 10% 20%;
+    --input: 150 10% 20%;
+    --ring: 140 55% 45%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(140 55% 45%), hsl(120 50% 35%));
+    --gradient-warm: linear-gradient(135deg, hsl(45 60% 35%), hsl(35 55% 30%));
+    --gradient-earth: linear-gradient(180deg, hsl(150 10% 10%), hsl(150 10% 12%));
+
+    --shadow-soft: 0 4px 12px hsl(0 0% 0% / 0.3);
+    --shadow-warm: 0 8px 25px hsl(0 0% 0% / 0.3);
+
+    --sidebar-background: 150 10% 10%;
+    --sidebar-foreground: 120 10% 88%;
+    --sidebar-primary: 140 55% 45%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 150 10% 18%;
+    --sidebar-accent-foreground: 120 10% 88%;
+    --sidebar-border: 150 10% 20%;
+    --sidebar-ring: 140 55% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
